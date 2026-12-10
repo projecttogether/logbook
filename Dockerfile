@@ -4,7 +4,7 @@
 #   migrate  applies database migrations, then exits
 #   cli      operator commands, e.g. `cli settings list` (src/cli); also on the PATH
 
-FROM node:26.13.1-bookworm-slim AS base
+FROM node:26.14.0-bookworm-slim AS base
 ENV NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
 
